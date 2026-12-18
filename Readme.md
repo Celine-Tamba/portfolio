@@ -7,6 +7,7 @@ MARVELOUS
 VERON
 JOEL
 NICODEM
+NATHAN NK
 
 ## Technologies 
 -HTML5
